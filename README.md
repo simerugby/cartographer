@@ -10,6 +10,8 @@ someone's head.
 > Built for the Kaggle × Google "5-Day AI Agents: Intensive Vibe Coding" capstone (track: Agents for Business).
 > Stack: Google ADK and native Gemini, developed in Claude Code.
 
+**Watch the five-minute demo:** https://youtu.be/2yPX0n4MAU0
+
 ## Why it's different
 
 Most "chat with your codebase" tools answer anything you ask, including things that aren't in the code.
@@ -67,6 +69,29 @@ The full security and cost posture is in `docs/SECURITY.md`.
 ## Architecture
 
 Cartographer is an ADK + Gemini agent, not a deterministic lookup. The gate is its guardrail.
+
+```mermaid
+flowchart TD
+    Q["Question: why is this built this way?"] --> C["Classify · LlmAgent<br/>gemini-2.5-flash-lite"]
+    C --> R["Retrieve · custom MCP tools<br/>get_source_span · git_blame_why · list_symbols"]
+    R --> SRC[("real code + PR / issue thread")]
+    SRC --> D["Draft candidate answer · LlmAgent<br/>gemini-2.5-pro"]
+    D --> G{"DETERMINISTIC GATE (no LLM)<br/>grounding/gate.py · AST-token, whole-word"}
+    G -->|"ACCEPT + deciding PR"| P["PROVEN<br/>file:line + the deciding PR"]
+    G -->|"ACCEPT, no thread"| PA["PARTIAL<br/>code checks out, why undocumented"]
+    G -->|"REJECT"| RF["REFUSAL<br/>logged as a bus-factor gap"]
+    P --> J["Advisory LLM-judge<br/>downgrade or reject, never upgrade"]
+    PA --> J
+    RF --> GAP[["Bus-factor gap report<br/>+ compounding memory"]]
+    classDef proven fill:#0b3b34,stroke:#2dd4bf,color:#e9f9f5,stroke-width:2px
+    classDef partial fill:#3a2c08,stroke:#f59e0b,color:#fdf3e0,stroke-width:2px
+    classDef refuse fill:#3a1414,stroke:#ef4444,color:#fde8e8,stroke-width:2px
+    classDef gate fill:#0d1117,stroke:#2dd4bf,color:#e6edf3,stroke-width:3px
+    class P proven
+    class PA partial
+    class RF refuse
+    class G gate
+```
 
 The agent runs two `LlmAgent`s: classify on `gemini-2.5-flash-lite` and draft on `gemini-2.5-pro` (verified live
 on Vertex). An ADK `Workflow` / `@node` graph routes classify, retrieve, draft, verify, then answer / partial /
@@ -139,9 +164,9 @@ deployed endpoint serves cached answers only; live AI is the local `run-local.ba
 
 ## Submission
 
-The capstone cover is `COVER-B-v3-FINAL` (user-supplied, AI-made, disclosed). The five-minute YouTube video
-follows the `/tour` walkthrough beat for beat and is the canonical demo, since the deployed service is
-authenticated and not public.
+The capstone cover is `COVER-B-v3-FINAL` (user-supplied, AI-made, disclosed). The five-minute demo video
+(https://youtu.be/2yPX0n4MAU0) follows the `/tour` walkthrough beat for beat and is the canonical demo, since the
+deployed service is authenticated and not public.
 
 ## License
 
