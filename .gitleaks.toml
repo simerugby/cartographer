@@ -1,0 +1,17 @@
+# gitleaks configuration.
+#
+# Extend the default ruleset, and allowlist one class of false positive. The test fixtures under
+# agent/fixtures/ are generated from PUBLIC upstream (Werkzeug) PR and issue threads. They contain
+# public git commit SHAs (for example the "pinned_sha" field, which records the commit a decision
+# maps to) and quoted GitHub notification footers. gitleaks' entropy check reads a 40-char hex SHA
+# as a token, but these are public identifiers, not repository secrets. All real source code is
+# still scanned.
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Public upstream test fixtures (git SHAs + quoted PR text), not repository secrets"
+paths = [
+  '''agent/fixtures/.*\.json''',
+]
