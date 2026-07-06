@@ -1,0 +1,54 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+  security-events: write  # gitleaks-action@v2 uploads a SARIF report to code scanning
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # gitleaks scans full history
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Python deps (pinned)
+        run: pip install -r requirements-dev.txt
+      - name: Install web deps (pinned)
+        run: npm --prefix web ci
+      - name: Secret scan (gitleaks)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Dependency audit (pip-audit)
+        run: pip-audit -r requirements.txt
+      - name: Verify gate (ruff + tests + eval gate + web build + typecheck)
+        run: bash scripts/verify.sh
+        # verify.sh's web-e2e block self-skips here because the Node Playwright browser is not yet
+        # installed; the dedicated step below installs it and runs the functional e2e gate explicitly.
+      - name: Install Playwright chromium (Node runner)
+        run: npx --prefix web playwright install --with-deps chromium
+      - name: Web functional e2e (Playwright, cached — hermetic, no creds)
+        run: npm --prefix web run test:e2e
+        env:
+          CI: "true"
+      - name: 3-beat demo (Playwright, cached — no creds)
+        run: |
+          python -m playwright install --with-deps chromium
+          python web/observe_demo.py
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the container image (same image Cloud Run deploys)
+        run: docker build -t cartographer:ci .

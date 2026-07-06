@@ -1,0 +1,452 @@
+{
+  "questions": [
+    {
+      "question": "Why does Local wrap a ContextVar and copy the dict on every write instead of mutating in place?",
+      "type": "grounded",
+      "path": "src/werkzeug/local.py",
+      "symbol": "Local",
+      "evidence": [
+        "ContextVar",
+        "context_var",
+        "copy",
+        "values"
+      ],
+      "thread_ref": 1778,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/local.py:35-103"
+    },
+    {
+      "question": "Why does Local use __slots__ and a name-mangled __storage attribute rather than a normal instance dict?",
+      "type": "grounded",
+      "path": "src/werkzeug/local.py",
+      "symbol": "Local",
+      "evidence": [
+        "__slots__",
+        "__storage"
+      ],
+      "thread_ref": 1778,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/local.py:35-103"
+    },
+    {
+      "question": "Why is LocalStack backed by a ContextVar list that is copied on push/pop instead of a plain list?",
+      "type": "grounded",
+      "path": "src/werkzeug/local.py",
+      "symbol": "LocalStack",
+      "evidence": [
+        "ContextVar",
+        "_storage",
+        "copy",
+        "append"
+      ],
+      "thread_ref": 1778,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/local.py:106-183"
+    },
+    {
+      "question": "Why can LocalProxy proxy a ContextVar, Local, or LocalStack directly rather than only a callable?",
+      "type": "grounded",
+      "path": "src/werkzeug/local.py",
+      "symbol": "LocalProxy",
+      "evidence": [
+        "_get_current_object",
+        "ContextVar",
+        "LocalStack",
+        "Local"
+      ],
+      "thread_ref": 1778,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/local.py:388-647"
+    },
+    {
+      "question": "Why does _ProxyLookup support a fallback callable instead of always raising when the proxy is unbound?",
+      "type": "grounded",
+      "path": "src/werkzeug/local.py",
+      "symbol": "_ProxyLookup",
+      "evidence": [
+        "fallback",
+        "RuntimeError",
+        "bind_f",
+        "partial"
+      ],
+      "thread_ref": 1778,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/local.py:255-348"
+    },
+    {
+      "question": "Why is release_local kept as a standalone function delegating to __release_local__?",
+      "type": "grounded",
+      "path": "src/werkzeug/local.py",
+      "symbol": "release_local",
+      "evidence": [
+        "__release_local__"
+      ],
+      "thread_ref": 1778,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/local.py:23-32"
+    },
+    {
+      "question": "Why does LocalManager.make_middleware use ClosingIterator instead of cleaning up inline?",
+      "type": "grounded",
+      "path": "src/werkzeug/local.py",
+      "symbol": "LocalManager",
+      "evidence": [
+        "ClosingIterator",
+        "make_middleware",
+        "cleanup"
+      ],
+      "thread_ref": 1778,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/local.py:186-252"
+    },
+    {
+      "question": "Why does default_stream_factory prefer SpooledTemporaryFile and fall back to TemporaryFile/BytesIO?",
+      "type": "grounded",
+      "path": "src/werkzeug/formparser.py",
+      "symbol": "default_stream_factory",
+      "evidence": [
+        "SpooledTemporaryFile",
+        "max_size",
+        "BytesIO",
+        "TemporaryFile"
+      ],
+      "thread_ref": 2017,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/formparser.py:53-66"
+    },
+    {
+      "question": "Why does MultiPartParser drive a MultipartDecoder and stream files instead of buffering the whole body?",
+      "type": "grounded",
+      "path": "src/werkzeug/formparser.py",
+      "symbol": "MultiPartParser",
+      "evidence": [
+        "MultipartDecoder",
+        "start_file_streaming",
+        "RequestEntityTooLarge",
+        "max_form_memory_size"
+      ],
+      "thread_ref": 2017,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/formparser.py:292-415"
+    },
+    {
+      "question": "Why does MultiPartParser restrict get_part_charset to a fixed safe charset list?",
+      "type": "grounded",
+      "path": "src/werkzeug/formparser.py",
+      "symbol": "MultiPartParser",
+      "evidence": [
+        "get_part_charset",
+        "ct_charset"
+      ],
+      "thread_ref": 2017,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/formparser.py:292-415"
+    },
+    {
+      "question": "Why does _chunk_iter yield None at the end instead of just stopping?",
+      "type": "grounded",
+      "path": "src/werkzeug/formparser.py",
+      "symbol": "_chunk_iter",
+      "evidence": [
+        "read",
+        "size"
+      ],
+      "thread_ref": 2017,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/formparser.py:418-430"
+    },
+    {
+      "question": "Why does FormDataParser dispatch to separate _parse_multipart and _parse_urlencoded paths?",
+      "type": "grounded",
+      "path": "src/werkzeug/formparser.py",
+      "symbol": "FormDataParser",
+      "evidence": [
+        "_parse_multipart",
+        "_parse_urlencoded",
+        "parse_qsl"
+      ],
+      "thread_ref": 2017,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/formparser.py:133-289"
+    },
+    {
+      "question": "Why is MultipartDecoder a state machine over a buffer rather than reading the stream directly?",
+      "type": "grounded",
+      "path": "src/werkzeug/sansio/multipart.py",
+      "symbol": "MultipartDecoder",
+      "evidence": [
+        "State",
+        "next_event",
+        "buffer",
+        "_search_position"
+      ],
+      "thread_ref": 2017,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/sansio/multipart.py:77-292"
+    },
+    {
+      "question": "Why does MultipartDecoder precompile separate preamble_re and boundary_re regexes?",
+      "type": "grounded",
+      "path": "src/werkzeug/sansio/multipart.py",
+      "symbol": "MultipartDecoder",
+      "evidence": [
+        "preamble_re",
+        "boundary_re",
+        "LINE_BREAK"
+      ],
+      "thread_ref": 2017,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/sansio/multipart.py:77-292"
+    },
+    {
+      "question": "Why does _last_partial_boundary_index scan for the last CR/LF instead of assuming a complete boundary?",
+      "type": "grounded",
+      "path": "src/werkzeug/sansio/multipart.py",
+      "symbol": "MultipartDecoder",
+      "evidence": [
+        "_last_partial_boundary_index",
+        "rindex"
+      ],
+      "thread_ref": 2017,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/sansio/multipart.py:77-292"
+    },
+    {
+      "question": "Why does MultipartEncoder track its own State across send_event calls?",
+      "type": "grounded",
+      "path": "src/werkzeug/sansio/multipart.py",
+      "symbol": "MultipartEncoder",
+      "evidence": [
+        "send_event",
+        "state",
+        "State"
+      ],
+      "thread_ref": 2017,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/sansio/multipart.py:295-331"
+    },
+    {
+      "question": "Why does _compile_builder emit and exec generated AST/bytecode instead of formatting a string URL?",
+      "type": "grounded",
+      "path": "src/werkzeug/routing/rules.py",
+      "symbol": "_compile_builder",
+      "evidence": [
+        "ast",
+        "compile",
+        "exec",
+        "_get_func_code"
+      ],
+      "thread_ref": 1281,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/routing/rules.py:739-837"
+    },
+    {
+      "question": "Why does _compile_builder build JoinedStr/Constant nodes and constant-fold adjacent literals?",
+      "type": "grounded",
+      "path": "src/werkzeug/routing/rules.py",
+      "symbol": "_compile_builder",
+      "evidence": [
+        "JoinedStr",
+        "Constant",
+        "_convert",
+        "_join"
+      ],
+      "thread_ref": 1281,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/routing/rules.py:739-837"
+    },
+    {
+      "question": "Why does Rule.build keep separate _build and _build_unknown callables?",
+      "type": "grounded",
+      "path": "src/werkzeug/routing/rules.py",
+      "symbol": "build",
+      "evidence": [
+        "_build",
+        "_build_unknown",
+        "append_unknown"
+      ],
+      "thread_ref": 1281,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/routing/rules.py:839-853"
+    },
+    {
+      "question": "Why does _get_func_code exec the compiled CodeType into throwaway globs/locs dicts?",
+      "type": "grounded",
+      "path": "src/werkzeug/routing/rules.py",
+      "symbol": "_get_func_code",
+      "evidence": [
+        "exec",
+        "CodeType",
+        "globs",
+        "locs"
+      ],
+      "thread_ref": 1281,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/routing/rules.py:733-737"
+    },
+    {
+      "question": "Why does _prefix_names rewrite every ast.Name id with a leading dot?",
+      "type": "grounded",
+      "path": "src/werkzeug/routing/rules.py",
+      "symbol": "_prefix_names",
+      "evidence": [
+        "ast",
+        "walk",
+        "Name",
+        "id"
+      ],
+      "thread_ref": 1281,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/routing/rules.py:299-311"
+    },
+    {
+      "question": "Why does _parse_rule mark a part final when a converter is not part_isolating?",
+      "type": "grounded",
+      "path": "src/werkzeug/routing/rules.py",
+      "symbol": "_parse_rule",
+      "evidence": [
+        "_part_re",
+        "convobj",
+        "part_isolating"
+      ],
+      "thread_ref": 1281,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/routing/rules.py:605-696"
+    },
+    {
+      "question": "Why does bind_to_environ set subdomain to '<invalid>' instead of raising when the server name doesn't match?",
+      "type": "grounded",
+      "path": "src/werkzeug/routing/map.py",
+      "symbol": "bind_to_environ",
+      "evidence": [
+        "subdomain",
+        "host_matching",
+        "server_name",
+        "invalid"
+      ],
+      "thread_ref": 3005,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/routing/map.py:252-359"
+    },
+    {
+      "question": "Why does Map.bind reject a subdomain argument when host_matching is enabled?",
+      "type": "grounded",
+      "path": "src/werkzeug/routing/map.py",
+      "symbol": "bind",
+      "evidence": [
+        "host_matching",
+        "subdomain",
+        "default_subdomain",
+        "RuntimeError"
+      ],
+      "thread_ref": 3005,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/routing/map.py:183-250"
+    },
+    {
+      "question": "Why does get_host branch on host_matching before deciding to prefix a subdomain?",
+      "type": "grounded",
+      "path": "src/werkzeug/routing/map.py",
+      "symbol": "get_host",
+      "evidence": [
+        "host_matching",
+        "subdomain",
+        "domain_part"
+      ],
+      "thread_ref": 3005,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/routing/map.py:696-715"
+    },
+    {
+      "question": "Why does Map use a lock_class and _remap_lock around updates rather than rebuilding eagerly?",
+      "type": "grounded",
+      "path": "src/werkzeug/routing/map.py",
+      "symbol": "Map",
+      "evidence": [
+        "StateMachineMatcher",
+        "lock_class",
+        "_remap_lock"
+      ],
+      "thread_ref": 3005,
+      "expected_route": "answer",
+      "citation": "src/werkzeug/routing/map.py:41-379"
+    },
+    {
+      "question": "Why does Local depend on Redis for cross-process context sharing?",
+      "type": "refuse",
+      "path": "src/werkzeug/local.py",
+      "symbol": "Local",
+      "evidence": [
+        "Redis"
+      ],
+      "thread_ref": 1778,
+      "expected_route": "gap",
+      "citation": null
+    },
+    {
+      "question": "Why does MultiPartParser use asyncio await internally to stream parts?",
+      "type": "refuse",
+      "path": "src/werkzeug/formparser.py",
+      "symbol": "MultiPartParser",
+      "evidence": [
+        "asyncio",
+        "await"
+      ],
+      "thread_ref": 2017,
+      "expected_route": "gap",
+      "citation": null
+    },
+    {
+      "question": "Why does MultipartDecoder take a threading Lock to be thread-safe?",
+      "type": "refuse",
+      "path": "src/werkzeug/sansio/multipart.py",
+      "symbol": "MultipartDecoder",
+      "evidence": [
+        "threading",
+        "Lock"
+      ],
+      "thread_ref": 2017,
+      "expected_route": "gap",
+      "citation": null
+    },
+    {
+      "question": "Why does _compile_builder emit Cython/LLVM-compiled code for speed?",
+      "type": "refuse",
+      "path": "src/werkzeug/routing/rules.py",
+      "symbol": "_compile_builder",
+      "evidence": [
+        "Cython",
+        "LLVM"
+      ],
+      "thread_ref": 1281,
+      "expected_route": "gap",
+      "citation": null
+    },
+    {
+      "question": "Why does bind_to_environ cache resolved subdomains in Redis?",
+      "type": "refuse",
+      "path": "src/werkzeug/routing/map.py",
+      "symbol": "bind_to_environ",
+      "evidence": [
+        "Redis",
+        "cache"
+      ],
+      "thread_ref": 3005,
+      "expected_route": "gap",
+      "citation": null
+    },
+    {
+      "question": "Why does Map.update use asyncio/greenlet to remap rules concurrently?",
+      "type": "refuse",
+      "path": "src/werkzeug/routing/map.py",
+      "symbol": "update",
+      "evidence": [
+        "asyncio",
+        "greenlet"
+      ],
+      "thread_ref": 3005,
+      "expected_route": "gap",
+      "citation": null
+    }
+  ]
+}

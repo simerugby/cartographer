@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node / web build
+node_modules/
+web/dist/
+web/tests/screenshots/
+*.local
+
+# Playwright e2e — reports + platform-specific visual baselines (never committed; see visual.spec.ts)
+web/test-results/
+web/playwright-report/
+web/blob-report/
+web/tests/e2e/**-snapshots/
+
+# Secrets / env — NEVER commit
+.env
+.env.*
+*.key
+service-account*.json
+gcloud-*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local scratch
+tmp/
+*.log
+
+# Runtime state (gap memory accumulates at request time)
+api/data/
+video/shots/
+video/out/
+video/*.webm

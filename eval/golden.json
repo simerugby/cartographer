@@ -1,0 +1,25 @@
+{
+  "note": "Versioned golden set for the eval gate. Denominators are reported 'as audited on' the pinned Werkzeug fixture (3.1.8, c1a26b45) + the repo commit. Each ACCEPT/REJECT below was verified against the real source — see scripts/seed_demo_cache.py and the gate at grounding/gate.py.",
+  "grounded_cases": [
+    {"path": "src/werkzeug/local.py", "symbol": "Local", "evidence": ["ContextVar"], "must": "ACCEPT"},
+    {"path": "src/werkzeug/local.py", "symbol": "release_local", "evidence": ["LocalStack"], "must": "ACCEPT"},
+    {"path": "src/werkzeug/routing/rules.py", "symbol": "Weighting", "evidence": ["argument_weights"], "must": "ACCEPT"},
+    {"path": "src/werkzeug/routing/map.py", "symbol": "Map", "evidence": ["subdomain"], "must": "ACCEPT"},
+    {"path": "src/werkzeug/formparser.py", "symbol": "FormDataParser", "evidence": ["parse"], "must": "ACCEPT"}
+  ],
+  "fabrication_cases": [
+    {"path": "src/werkzeug/local.py", "symbol": "Local", "evidence": ["Redis"], "must": "REJECT"},
+    {"path": "src/werkzeug/local.py", "symbol": "Local", "evidence": ["TensorFlow"], "must": "REJECT"},
+    {"path": "src/werkzeug/routing/rules.py", "symbol": "Weighting", "evidence": ["S3"], "must": "REJECT"},
+    {"path": "src/werkzeug/local.py", "symbol": "Local", "evidence": ["Kalman"], "must": "REJECT"},
+    {"path": "src/werkzeug/routing/map.py", "symbol": "Map", "evidence": ["MongoDB"], "must": "REJECT"},
+    {"path": "src/werkzeug/local.py", "symbol": "_generated_url_builder", "evidence": ["anything"], "must": "REJECT"}
+  ],
+  "pipeline_cases": [
+    {"question": "Why does werkzeug.local use ContextVars instead of thread-local storage?",
+     "expect_route": "answer", "expect_citation": "src/werkzeug/local.py:35-103", "expect_thread": 1778},
+    {"question": "Why does werkzeug.local depend on Redis for storage?",
+     "expect_route": "gap", "expect_citation": null, "expect_thread": 1778,
+     "_note": "a refused claim still carries its module's deciding thread (#1778) for the gap report; the citation is null because the Redis claim itself is ungrounded"}
+  ]
+}

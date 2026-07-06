@@ -1,0 +1,11 @@
+# Keep the Cloud Build upload small + clean (the Dockerfile rebuilds web/dist + installs deps).
+.git/
+.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+web/node_modules/
+web/dist/
+web/tests/screenshots/
+api/data/
+*.log

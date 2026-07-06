@@ -1,0 +1,370 @@
+{
+  "repo": "pallets/werkzeug",
+  "note": "owners pseudonymized; commit data is public",
+  "modules": {
+    "src/werkzeug/__init__.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.82,
+      "contributors": 2,
+      "commits_sampled": 56,
+      "last_touched": "2024-10-27"
+    },
+    "src/werkzeug/_internal.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.7,
+      "contributors": 8,
+      "commits_sampled": 46,
+      "last_touched": "2025-05-14"
+    },
+    "src/werkzeug/_reloader.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.62,
+      "contributors": 8,
+      "commits_sampled": 34,
+      "last_touched": "2025-07-09"
+    },
+    "src/werkzeug/datastructures/__init__.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.75,
+      "contributors": 2,
+      "commits_sampled": 4,
+      "last_touched": "2024-10-28"
+    },
+    "src/werkzeug/datastructures/accept.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 1.0,
+      "contributors": 1,
+      "commits_sampled": 3,
+      "last_touched": "2024-10-28"
+    },
+    "src/werkzeug/datastructures/auth.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.75,
+      "contributors": 5,
+      "commits_sampled": 16,
+      "last_touched": "2026-03-20"
+    },
+    "src/werkzeug/datastructures/cache_control.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.75,
+      "contributors": 3,
+      "commits_sampled": 8,
+      "last_touched": "2025-05-14"
+    },
+    "src/werkzeug/datastructures/csp.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.75,
+      "contributors": 2,
+      "commits_sampled": 4,
+      "last_touched": "2025-12-20"
+    },
+    "src/werkzeug/datastructures/etag.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 1.0,
+      "contributors": 1,
+      "commits_sampled": 3,
+      "last_touched": "2024-10-28"
+    },
+    "src/werkzeug/datastructures/file_storage.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.83,
+      "contributors": 2,
+      "commits_sampled": 6,
+      "last_touched": "2025-05-14"
+    },
+    "src/werkzeug/datastructures/headers.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.93,
+      "contributors": 2,
+      "commits_sampled": 14,
+      "last_touched": "2025-06-08"
+    },
+    "src/werkzeug/datastructures/mixins.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.8,
+      "contributors": 2,
+      "commits_sampled": 5,
+      "last_touched": "2025-11-25"
+    },
+    "src/werkzeug/datastructures/range.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 1.0,
+      "contributors": 1,
+      "commits_sampled": 4,
+      "last_touched": "2025-05-14"
+    },
+    "src/werkzeug/datastructures/structures.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.79,
+      "contributors": 4,
+      "commits_sampled": 14,
+      "last_touched": "2025-12-02"
+    },
+    "src/werkzeug/debug/__init__.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.69,
+      "contributors": 13,
+      "commits_sampled": 49,
+      "last_touched": "2025-12-09"
+    },
+    "src/werkzeug/debug/console.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.64,
+      "contributors": 5,
+      "commits_sampled": 25,
+      "last_touched": "2024-04-08"
+    },
+    "src/werkzeug/debug/repr.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.7,
+      "contributors": 3,
+      "commits_sampled": 23,
+      "last_touched": "2024-04-08"
+    },
+    "src/werkzeug/debug/tbtools.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.57,
+      "contributors": 12,
+      "commits_sampled": 47,
+      "last_touched": "2025-11-27"
+    },
+    "src/werkzeug/exceptions.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.67,
+      "contributors": 15,
+      "commits_sampled": 63,
+      "last_touched": "2025-11-27"
+    },
+    "src/werkzeug/formparser.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.77,
+      "contributors": 7,
+      "commits_sampled": 52,
+      "last_touched": "2024-10-27"
+    },
+    "src/werkzeug/http.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.67,
+      "contributors": 11,
+      "commits_sampled": 82,
+      "last_touched": "2026-03-21"
+    },
+    "src/werkzeug/local.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.68,
+      "contributors": 6,
+      "commits_sampled": 50,
+      "last_touched": "2025-06-08"
+    },
+    "src/werkzeug/middleware/__init__.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 1.0,
+      "contributors": 1,
+      "commits_sampled": 3,
+      "last_touched": "2023-06-08"
+    },
+    "src/werkzeug/middleware/dispatcher.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.56,
+      "contributors": 2,
+      "commits_sampled": 9,
+      "last_touched": "2024-04-08"
+    },
+    "src/werkzeug/middleware/http_proxy.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.65,
+      "contributors": 3,
+      "commits_sampled": 17,
+      "last_touched": "2024-04-08"
+    },
+    "src/werkzeug/middleware/lint.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.64,
+      "contributors": 5,
+      "commits_sampled": 25,
+      "last_touched": "2024-10-27"
+    },
+    "src/werkzeug/middleware/profiler.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.61,
+      "contributors": 5,
+      "commits_sampled": 18,
+      "last_touched": "2024-04-08"
+    },
+    "src/werkzeug/middleware/proxy_fix.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.65,
+      "contributors": 5,
+      "commits_sampled": 17,
+      "last_touched": "2024-04-08"
+    },
+    "src/werkzeug/middleware/shared_data.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.7,
+      "contributors": 6,
+      "commits_sampled": 27,
+      "last_touched": "2024-10-27"
+    },
+    "src/werkzeug/routing/__init__.py": {
+      "sole_keeper": "keeper-b84448",
+      "concentration": 0.57,
+      "contributors": 4,
+      "commits_sampled": 7,
+      "last_touched": "2024-04-08"
+    },
+    "src/werkzeug/routing/converters.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.67,
+      "contributors": 3,
+      "commits_sampled": 12,
+      "last_touched": "2024-04-08"
+    },
+    "src/werkzeug/routing/exceptions.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.6,
+      "contributors": 2,
+      "commits_sampled": 5,
+      "last_touched": "2024-05-05"
+    },
+    "src/werkzeug/routing/map.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.83,
+      "contributors": 2,
+      "commits_sampled": 24,
+      "last_touched": "2026-02-04"
+    },
+    "src/werkzeug/routing/matcher.py": {
+      "sole_keeper": "keeper-b84448",
+      "concentration": 0.8,
+      "contributors": 2,
+      "commits_sampled": 10,
+      "last_touched": "2026-03-24"
+    },
+    "src/werkzeug/routing/rules.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.58,
+      "contributors": 4,
+      "commits_sampled": 33,
+      "last_touched": "2026-03-24"
+    },
+    "src/werkzeug/sansio/__init__.py": {
+      "sole_keeper": "keeper-b84448",
+      "concentration": 1.0,
+      "contributors": 1,
+      "commits_sampled": 1,
+      "last_touched": "2021-01-19"
+    },
+    "src/werkzeug/sansio/http.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.82,
+      "contributors": 3,
+      "commits_sampled": 11,
+      "last_touched": "2025-05-14"
+    },
+    "src/werkzeug/sansio/multipart.py": {
+      "sole_keeper": "keeper-b84448",
+      "concentration": 0.53,
+      "contributors": 5,
+      "commits_sampled": 19,
+      "last_touched": "2026-01-20"
+    },
+    "src/werkzeug/sansio/request.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.71,
+      "contributors": 5,
+      "commits_sampled": 28,
+      "last_touched": "2026-02-24"
+    },
+    "src/werkzeug/sansio/response.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.64,
+      "contributors": 7,
+      "commits_sampled": 28,
+      "last_touched": "2025-12-20"
+    },
+    "src/werkzeug/sansio/utils.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.69,
+      "contributors": 3,
+      "commits_sampled": 16,
+      "last_touched": "2026-04-02"
+    },
+    "src/werkzeug/security.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.72,
+      "contributors": 6,
+      "commits_sampled": 36,
+      "last_touched": "2026-02-18"
+    },
+    "src/werkzeug/serving.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.68,
+      "contributors": 20,
+      "commits_sampled": 99,
+      "last_touched": "2026-03-23"
+    },
+    "src/werkzeug/test.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.76,
+      "contributors": 11,
+      "commits_sampled": 78,
+      "last_touched": "2025-06-08"
+    },
+    "src/werkzeug/testapp.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.71,
+      "contributors": 4,
+      "commits_sampled": 21,
+      "last_touched": "2024-04-08"
+    },
+    "src/werkzeug/urls.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.72,
+      "contributors": 7,
+      "commits_sampled": 47,
+      "last_touched": "2024-05-05"
+    },
+    "src/werkzeug/user_agent.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 1.0,
+      "contributors": 1,
+      "commits_sampled": 4,
+      "last_touched": "2023-04-19"
+    },
+    "src/werkzeug/utils.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.76,
+      "contributors": 13,
+      "commits_sampled": 76,
+      "last_touched": "2026-02-25"
+    },
+    "src/werkzeug/wrappers/__init__.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 1.0,
+      "contributors": 1,
+      "commits_sampled": 6,
+      "last_touched": "2023-11-11"
+    },
+    "src/werkzeug/wrappers/request.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.69,
+      "contributors": 9,
+      "commits_sampled": 49,
+      "last_touched": "2025-11-27"
+    },
+    "src/werkzeug/wrappers/response.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.68,
+      "contributors": 8,
+      "commits_sampled": 47,
+      "last_touched": "2026-02-13"
+    },
+    "src/werkzeug/wsgi.py": {
+      "sole_keeper": "keeper-6d4085",
+      "concentration": 0.66,
+      "contributors": 7,
+      "commits_sampled": 41,
+      "last_touched": "2026-02-24"
+    }
+  }
+}

@@ -1,0 +1,201 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Cartographer design tokens (the design/decision notes). Single dark theme.
+   Raw LOCKED sRGB hex at :root; re-exposed in @theme inline so Tailwind utilities exist. */
+:root {
+  --bezel: #06080d;
+  --background: #0b0e14;
+  --surface-2: #141925;
+  --surface-3: #1b2230;
+  --overlay: #222b3b;
+
+  --foreground: #e6edf3;
+  --text-dim: #aab6c4;
+  --muted-foreground: #8b98ad;
+  --text-faint: #3a4453;
+
+  --verified: #2dd4bf;
+  --verified-foreground: #08201d;
+  --verified-dim: rgb(45 212 191 / 0.14);
+  --inferred: #f4c152;
+  --inferred-foreground: #0b0e14;
+  --inferred-dim: rgb(244 193 82 / 0.12);
+  --refused: #ff5c5c;
+  --refused-foreground: #e6edf3;
+  --refused-dim: rgb(255 92 92 / 0.12);
+  --info: #5b9dff;
+
+  --border: rgb(230 237 243 / 0.08);
+  --border-strong: rgb(230 237 243 / 0.14);
+  --border-bezel: #1e2a36;
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-bezel: var(--bezel);
+  --color-background: var(--background);
+  --color-surface-1: var(--background);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-overlay: var(--overlay);
+
+  --color-foreground: var(--foreground);
+  --color-text-dim: var(--text-dim);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-text-faint: var(--text-faint);
+
+  --color-verified: var(--verified);
+  --color-verified-foreground: var(--verified-foreground);
+  --color-inferred: var(--inferred);
+  --color-inferred-foreground: var(--inferred-foreground);
+  --color-refused: var(--refused);
+  --color-refused-foreground: var(--refused-foreground);
+  --color-info: var(--info);
+
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-border-bezel: var(--border-bezel);
+
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", "Inter Variable", sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --radius-xs: calc(var(--radius) - 4px);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv11", "ss01", "calt", "kern";
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--surface-3);
+    border-radius: 6px;
+    border: 2px solid var(--background);
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  /* The locked 2-layer teal focus ring on every interactive element (WCAG 2.2, static). */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  [tabindex]:focus-visible {
+    outline: none;
+    box-shadow:
+      0 0 0 1px var(--background),
+      0 0 0 3px var(--verified-dim),
+      0 0 0 4px var(--verified);
+    border-radius: var(--radius-sm);
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+}
+@utility text-gauge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.4px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+@utility text-code {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 20px;
+}
+@utility text-label {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+}
+
+.guide-rule {
+  width: 1px;
+  background: linear-gradient(180deg, transparent, var(--verified) 20%, var(--verified) 80%, transparent);
+}
+.mono {
+  font-family: var(--font-mono);
+  font-feature-settings: "zero" on;
+  /* Tabular figures so every metric / count / line-number aligns by place value (instrument read). */
+  font-variant-numeric: slashed-zero tabular-nums;
+}
+
+/* Faint engineered-surface texture: a 24px dot grid behind Overview/Atlas so the dark gutters between
+   instrument panes read as a designed surface, not empty void. */
+.bg-dots {
+  background-image: radial-gradient(rgb(230 237 243 / 0.045) 1px, transparent 1.5px);
+  background-size: 24px 24px;
+  background-position: -1px -1px;
+}
+
+/* A soft radial teal glow painted on the hero pane BODY (behind its content) — anchors the dashboard
+   and makes any negative space around the headline read as intentional. */
+.hero-glow {
+  background: radial-gradient(78% 92% at 12% 0%, rgb(45 212 191 / 0.1), transparent 62%);
+}
+
+/* Staggered entrance for tiles/rows. transform + opacity only (GPU); each item sets animation-delay
+   inline. The reduced-motion guard below zeroes both duration AND delay so content snaps to final. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.32s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* The gap-stamp "thunk" keyframe (Motion drives the live one; this backs reduced-motion + CSS use). */
+@keyframes stamp {
+  0% {
+    transform: scale(1.7) rotate(-14deg);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(0.97) rotate(-7deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(-7deg);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

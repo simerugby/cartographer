@@ -1,0 +1,1299 @@
+{
+  "repo": "pallets/werkzeug",
+  "pinned_sha": "c1a26b45fb06d5e086b4d6be820c3302f588d815",
+  "packages": [
+    "core",
+    "datastructures",
+    "debug",
+    "middleware",
+    "routing",
+    "sansio",
+    "wrappers"
+  ],
+  "modules": {
+    "src/werkzeug/__init__.py": {
+      "package": "core",
+      "symbols": 0,
+      "loc": 5,
+      "kind": "module"
+    },
+    "src/werkzeug/_internal.py": {
+      "package": "core",
+      "symbols": 17,
+      "loc": 212,
+      "kind": "function"
+    },
+    "src/werkzeug/_reloader.py": {
+      "package": "core",
+      "symbols": 22,
+      "loc": 466,
+      "kind": "function"
+    },
+    "src/werkzeug/datastructures/__init__.py": {
+      "package": "datastructures",
+      "symbols": 1,
+      "loc": 65,
+      "kind": "function"
+    },
+    "src/werkzeug/datastructures/accept.py": {
+      "package": "datastructures",
+      "symbols": 25,
+      "loc": 351,
+      "kind": "class"
+    },
+    "src/werkzeug/datastructures/auth.py": {
+      "package": "datastructures",
+      "symbols": 20,
+      "loc": 321,
+      "kind": "class"
+    },
+    "src/werkzeug/datastructures/cache_control.py": {
+      "package": "datastructures",
+      "symbols": 11,
+      "loc": 274,
+      "kind": "class"
+    },
+    "src/werkzeug/datastructures/csp.py": {
+      "package": "datastructures",
+      "symbols": 9,
+      "loc": 101,
+      "kind": "mixed"
+    },
+    "src/werkzeug/datastructures/etag.py": {
+      "package": "datastructures",
+      "symbols": 16,
+      "loc": 107,
+      "kind": "class"
+    },
+    "src/werkzeug/datastructures/file_storage.py": {
+      "package": "datastructures",
+      "symbols": 15,
+      "loc": 210,
+      "kind": "class"
+    },
+    "src/werkzeug/datastructures/headers.py": {
+      "package": "datastructures",
+      "symbols": 40,
+      "loc": 663,
+      "kind": "mixed"
+    },
+    "src/werkzeug/datastructures/mixins.py": {
+      "package": "datastructures",
+      "symbols": 35,
+      "loc": 318,
+      "kind": "class"
+    },
+    "src/werkzeug/datastructures/range.py": {
+      "package": "datastructures",
+      "symbols": 17,
+      "loc": 215,
+      "kind": "class"
+    },
+    "src/werkzeug/datastructures/structures.py": {
+      "package": "datastructures",
+      "symbols": 62,
+      "loc": 1240,
+      "kind": "class"
+    },
+    "src/werkzeug/debug/__init__.py": {
+      "package": "debug",
+      "symbols": 20,
+      "loc": 575,
+      "kind": "function"
+    },
+    "src/werkzeug/debug/console.py": {
+      "package": "debug",
+      "symbols": 30,
+      "loc": 220,
+      "kind": "class"
+    },
+    "src/werkzeug/debug/repr.py": {
+      "package": "debug",
+      "symbols": 20,
+      "loc": 283,
+      "kind": "function"
+    },
+    "src/werkzeug/debug/tbtools.py": {
+      "package": "debug",
+      "symbols": 17,
+      "loc": 450,
+      "kind": "mixed"
+    },
+    "src/werkzeug/exceptions.py": {
+      "package": "core",
+      "symbols": 50,
+      "loc": 906,
+      "kind": "class"
+    },
+    "src/werkzeug/formparser.py": {
+      "package": "core",
+      "symbols": 15,
+      "loc": 431,
+      "kind": "function"
+    },
+    "src/werkzeug/http.py": {
+      "package": "core",
+      "symbols": 33,
+      "loc": 1444,
+      "kind": "function"
+    },
+    "src/werkzeug/local.py": {
+      "package": "core",
+      "symbols": 30,
+      "loc": 654,
+      "kind": "class"
+    },
+    "src/werkzeug/middleware/__init__.py": {
+      "package": "middleware",
+      "symbols": 0,
+      "loc": 1,
+      "kind": "module"
+    },
+    "src/werkzeug/middleware/dispatcher.py": {
+      "package": "middleware",
+      "symbols": 3,
+      "loc": 82,
+      "kind": "class"
+    },
+    "src/werkzeug/middleware/http_proxy.py": {
+      "package": "middleware",
+      "symbols": 7,
+      "loc": 237,
+      "kind": "class"
+    },
+    "src/werkzeug/middleware/lint.py": {
+      "package": "middleware",
+      "symbols": 24,
+      "loc": 440,
+      "kind": "class"
+    },
+    "src/werkzeug/middleware/profiler.py": {
+      "package": "middleware",
+      "symbols": 5,
+      "loc": 156,
+      "kind": "class"
+    },
+    "src/werkzeug/middleware/proxy_fix.py": {
+      "package": "middleware",
+      "symbols": 4,
+      "loc": 184,
+      "kind": "class"
+    },
+    "src/werkzeug/middleware/shared_data.py": {
+      "package": "middleware",
+      "symbols": 10,
+      "loc": 284,
+      "kind": "class"
+    },
+    "src/werkzeug/routing/__init__.py": {
+      "package": "routing",
+      "symbols": 0,
+      "loc": 135,
+      "kind": "module"
+    },
+    "src/werkzeug/routing/converters.py": {
+      "package": "routing",
+      "symbols": 14,
+      "loc": 262,
+      "kind": "class"
+    },
+    "src/werkzeug/routing/exceptions.py": {
+      "package": "routing",
+      "symbols": 13,
+      "loc": 153,
+      "kind": "class"
+    },
+    "src/werkzeug/routing/map.py": {
+      "package": "routing",
+      "symbols": 25,
+      "loc": 929,
+      "kind": "class"
+    },
+    "src/werkzeug/routing/matcher.py": {
+      "package": "routing",
+      "symbols": 9,
+      "loc": 203,
+      "kind": "class"
+    },
+    "src/werkzeug/routing/rules.py": {
+      "package": "routing",
+      "symbols": 36,
+      "loc": 928,
+      "kind": "class"
+    },
+    "src/werkzeug/sansio/__init__.py": {
+      "package": "sansio",
+      "symbols": 0,
+      "loc": 1,
+      "kind": "module"
+    },
+    "src/werkzeug/sansio/http.py": {
+      "package": "sansio",
+      "symbols": 3,
+      "loc": 171,
+      "kind": "function"
+    },
+    "src/werkzeug/sansio/multipart.py": {
+      "package": "sansio",
+      "symbols": 17,
+      "loc": 332,
+      "kind": "class"
+    },
+    "src/werkzeug/sansio/request.py": {
+      "package": "sansio",
+      "symbols": 32,
+      "loc": 537,
+      "kind": "class"
+    },
+    "src/werkzeug/sansio/response.py": {
+      "package": "sansio",
+      "symbols": 24,
+      "loc": 764,
+      "kind": "mixed"
+    },
+    "src/werkzeug/sansio/utils.py": {
+      "package": "sansio",
+      "symbols": 4,
+      "loc": 225,
+      "kind": "function"
+    },
+    "src/werkzeug/security.py": {
+      "package": "core",
+      "symbols": 5,
+      "loc": 202,
+      "kind": "function"
+    },
+    "src/werkzeug/serving.py": {
+      "package": "core",
+      "symbols": 41,
+      "loc": 1127,
+      "kind": "function"
+    },
+    "src/werkzeug/test.py": {
+      "package": "core",
+      "symbols": 58,
+      "loc": 1465,
+      "kind": "mixed"
+    },
+    "src/werkzeug/testapp.py": {
+      "package": "core",
+      "symbols": 4,
+      "loc": 195,
+      "kind": "function"
+    },
+    "src/werkzeug/urls.py": {
+      "package": "core",
+      "symbols": 7,
+      "loc": 204,
+      "kind": "function"
+    },
+    "src/werkzeug/user_agent.py": {
+      "package": "core",
+      "symbols": 6,
+      "loc": 48,
+      "kind": "class"
+    },
+    "src/werkzeug/utils.py": {
+      "package": "core",
+      "symbols": 18,
+      "loc": 685,
+      "kind": "function"
+    },
+    "src/werkzeug/wrappers/__init__.py": {
+      "package": "wrappers",
+      "symbols": 0,
+      "loc": 4,
+      "kind": "module"
+    },
+    "src/werkzeug/wrappers/request.py": {
+      "package": "wrappers",
+      "symbols": 23,
+      "loc": 651,
+      "kind": "class"
+    },
+    "src/werkzeug/wrappers/response.py": {
+      "package": "wrappers",
+      "symbols": 38,
+      "loc": 839,
+      "kind": "class"
+    },
+    "src/werkzeug/wsgi.py": {
+      "package": "core",
+      "symbols": 29,
+      "loc": 610,
+      "kind": "function"
+    }
+  },
+  "import_edges": [
+    [
+      "src/werkzeug/__init__.py",
+      "src/werkzeug/serving.py"
+    ],
+    [
+      "src/werkzeug/__init__.py",
+      "src/werkzeug/test.py"
+    ],
+    [
+      "src/werkzeug/__init__.py",
+      "src/werkzeug/wrappers/__init__.py"
+    ],
+    [
+      "src/werkzeug/_internal.py",
+      "src/werkzeug/wrappers/request.py"
+    ],
+    [
+      "src/werkzeug/_reloader.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/datastructures/__init__.py",
+      "src/werkzeug/datastructures/accept.py"
+    ],
+    [
+      "src/werkzeug/datastructures/__init__.py",
+      "src/werkzeug/datastructures/auth.py"
+    ],
+    [
+      "src/werkzeug/datastructures/__init__.py",
+      "src/werkzeug/datastructures/cache_control.py"
+    ],
+    [
+      "src/werkzeug/datastructures/__init__.py",
+      "src/werkzeug/datastructures/csp.py"
+    ],
+    [
+      "src/werkzeug/datastructures/__init__.py",
+      "src/werkzeug/datastructures/etag.py"
+    ],
+    [
+      "src/werkzeug/datastructures/__init__.py",
+      "src/werkzeug/datastructures/file_storage.py"
+    ],
+    [
+      "src/werkzeug/datastructures/__init__.py",
+      "src/werkzeug/datastructures/headers.py"
+    ],
+    [
+      "src/werkzeug/datastructures/__init__.py",
+      "src/werkzeug/datastructures/mixins.py"
+    ],
+    [
+      "src/werkzeug/datastructures/__init__.py",
+      "src/werkzeug/datastructures/range.py"
+    ],
+    [
+      "src/werkzeug/datastructures/__init__.py",
+      "src/werkzeug/datastructures/structures.py"
+    ],
+    [
+      "src/werkzeug/datastructures/accept.py",
+      "src/werkzeug/datastructures/structures.py"
+    ],
+    [
+      "src/werkzeug/datastructures/auth.py",
+      "src/werkzeug/datastructures/structures.py"
+    ],
+    [
+      "src/werkzeug/datastructures/auth.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/datastructures/cache_control.py",
+      "src/werkzeug/__init__.py"
+    ],
+    [
+      "src/werkzeug/datastructures/cache_control.py",
+      "src/werkzeug/datastructures/mixins.py"
+    ],
+    [
+      "src/werkzeug/datastructures/cache_control.py",
+      "src/werkzeug/datastructures/structures.py"
+    ],
+    [
+      "src/werkzeug/datastructures/cache_control.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/datastructures/csp.py",
+      "src/werkzeug/datastructures/structures.py"
+    ],
+    [
+      "src/werkzeug/datastructures/csp.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/datastructures/etag.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/datastructures/file_storage.py",
+      "src/werkzeug/__init__.py"
+    ],
+    [
+      "src/werkzeug/datastructures/file_storage.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/datastructures/file_storage.py",
+      "src/werkzeug/datastructures/headers.py"
+    ],
+    [
+      "src/werkzeug/datastructures/file_storage.py",
+      "src/werkzeug/datastructures/structures.py"
+    ],
+    [
+      "src/werkzeug/datastructures/file_storage.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/datastructures/headers.py",
+      "src/werkzeug/__init__.py"
+    ],
+    [
+      "src/werkzeug/datastructures/headers.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/datastructures/headers.py",
+      "src/werkzeug/datastructures/mixins.py"
+    ],
+    [
+      "src/werkzeug/datastructures/headers.py",
+      "src/werkzeug/datastructures/structures.py"
+    ],
+    [
+      "src/werkzeug/datastructures/headers.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/datastructures/headers.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/datastructures/mixins.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/datastructures/range.py",
+      "src/werkzeug/__init__.py"
+    ],
+    [
+      "src/werkzeug/datastructures/range.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/datastructures/structures.py",
+      "src/werkzeug/__init__.py"
+    ],
+    [
+      "src/werkzeug/datastructures/structures.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/datastructures/structures.py",
+      "src/werkzeug/datastructures/mixins.py"
+    ],
+    [
+      "src/werkzeug/datastructures/structures.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/datastructures/structures.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/debug/console.py"
+    ],
+    [
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/debug/tbtools.py"
+    ],
+    [
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/sansio/utils.py"
+    ],
+    [
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/security.py"
+    ],
+    [
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/utils.py"
+    ],
+    [
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/wrappers/request.py"
+    ],
+    [
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/wrappers/response.py"
+    ],
+    [
+      "src/werkzeug/debug/console.py",
+      "src/werkzeug/debug/repr.py"
+    ],
+    [
+      "src/werkzeug/debug/console.py",
+      "src/werkzeug/debug/tbtools.py"
+    ],
+    [
+      "src/werkzeug/debug/tbtools.py",
+      "src/werkzeug/debug/console.py"
+    ],
+    [
+      "src/werkzeug/debug/tbtools.py",
+      "src/werkzeug/utils.py"
+    ],
+    [
+      "src/werkzeug/exceptions.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/exceptions.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/exceptions.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/exceptions.py",
+      "src/werkzeug/sansio/response.py"
+    ],
+    [
+      "src/werkzeug/exceptions.py",
+      "src/werkzeug/wrappers/request.py"
+    ],
+    [
+      "src/werkzeug/exceptions.py",
+      "src/werkzeug/wrappers/response.py"
+    ],
+    [
+      "src/werkzeug/formparser.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/formparser.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/formparser.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/formparser.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/formparser.py",
+      "src/werkzeug/sansio/multipart.py"
+    ],
+    [
+      "src/werkzeug/formparser.py",
+      "src/werkzeug/wsgi.py"
+    ],
+    [
+      "src/werkzeug/http.py",
+      "src/werkzeug/__init__.py"
+    ],
+    [
+      "src/werkzeug/http.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/http.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/http.py",
+      "src/werkzeug/sansio/__init__.py"
+    ],
+    [
+      "src/werkzeug/http.py",
+      "src/werkzeug/sansio/http.py"
+    ],
+    [
+      "src/werkzeug/local.py",
+      "src/werkzeug/wsgi.py"
+    ],
+    [
+      "src/werkzeug/middleware/http_proxy.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/middleware/http_proxy.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/middleware/http_proxy.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/middleware/http_proxy.py",
+      "src/werkzeug/wsgi.py"
+    ],
+    [
+      "src/werkzeug/middleware/lint.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/middleware/lint.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/middleware/lint.py",
+      "src/werkzeug/wsgi.py"
+    ],
+    [
+      "src/werkzeug/middleware/proxy_fix.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/middleware/shared_data.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/middleware/shared_data.py",
+      "src/werkzeug/security.py"
+    ],
+    [
+      "src/werkzeug/middleware/shared_data.py",
+      "src/werkzeug/utils.py"
+    ],
+    [
+      "src/werkzeug/middleware/shared_data.py",
+      "src/werkzeug/wsgi.py"
+    ],
+    [
+      "src/werkzeug/routing/__init__.py",
+      "src/werkzeug/routing/converters.py"
+    ],
+    [
+      "src/werkzeug/routing/__init__.py",
+      "src/werkzeug/routing/exceptions.py"
+    ],
+    [
+      "src/werkzeug/routing/__init__.py",
+      "src/werkzeug/routing/map.py"
+    ],
+    [
+      "src/werkzeug/routing/__init__.py",
+      "src/werkzeug/routing/matcher.py"
+    ],
+    [
+      "src/werkzeug/routing/__init__.py",
+      "src/werkzeug/routing/rules.py"
+    ],
+    [
+      "src/werkzeug/routing/converters.py",
+      "src/werkzeug/routing/map.py"
+    ],
+    [
+      "src/werkzeug/routing/exceptions.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/routing/exceptions.py",
+      "src/werkzeug/routing/map.py"
+    ],
+    [
+      "src/werkzeug/routing/exceptions.py",
+      "src/werkzeug/routing/rules.py"
+    ],
+    [
+      "src/werkzeug/routing/exceptions.py",
+      "src/werkzeug/utils.py"
+    ],
+    [
+      "src/werkzeug/routing/exceptions.py",
+      "src/werkzeug/wrappers/request.py"
+    ],
+    [
+      "src/werkzeug/routing/exceptions.py",
+      "src/werkzeug/wrappers/response.py"
+    ],
+    [
+      "src/werkzeug/routing/map.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/routing/map.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/routing/map.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/routing/map.py",
+      "src/werkzeug/routing/converters.py"
+    ],
+    [
+      "src/werkzeug/routing/map.py",
+      "src/werkzeug/routing/exceptions.py"
+    ],
+    [
+      "src/werkzeug/routing/map.py",
+      "src/werkzeug/routing/matcher.py"
+    ],
+    [
+      "src/werkzeug/routing/map.py",
+      "src/werkzeug/routing/rules.py"
+    ],
+    [
+      "src/werkzeug/routing/map.py",
+      "src/werkzeug/urls.py"
+    ],
+    [
+      "src/werkzeug/routing/map.py",
+      "src/werkzeug/wrappers/request.py"
+    ],
+    [
+      "src/werkzeug/routing/map.py",
+      "src/werkzeug/wsgi.py"
+    ],
+    [
+      "src/werkzeug/routing/matcher.py",
+      "src/werkzeug/routing/converters.py"
+    ],
+    [
+      "src/werkzeug/routing/matcher.py",
+      "src/werkzeug/routing/exceptions.py"
+    ],
+    [
+      "src/werkzeug/routing/matcher.py",
+      "src/werkzeug/routing/rules.py"
+    ],
+    [
+      "src/werkzeug/routing/rules.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/routing/rules.py",
+      "src/werkzeug/routing/converters.py"
+    ],
+    [
+      "src/werkzeug/routing/rules.py",
+      "src/werkzeug/routing/map.py"
+    ],
+    [
+      "src/werkzeug/routing/rules.py",
+      "src/werkzeug/urls.py"
+    ],
+    [
+      "src/werkzeug/sansio/http.py",
+      "src/werkzeug/__init__.py"
+    ],
+    [
+      "src/werkzeug/sansio/http.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/sansio/http.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/sansio/http.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/sansio/multipart.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/sansio/multipart.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/sansio/multipart.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/sansio/request.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/sansio/request.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/sansio/request.py",
+      "src/werkzeug/sansio/http.py"
+    ],
+    [
+      "src/werkzeug/sansio/request.py",
+      "src/werkzeug/sansio/utils.py"
+    ],
+    [
+      "src/werkzeug/sansio/request.py",
+      "src/werkzeug/user_agent.py"
+    ],
+    [
+      "src/werkzeug/sansio/request.py",
+      "src/werkzeug/utils.py"
+    ],
+    [
+      "src/werkzeug/sansio/response.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/sansio/response.py",
+      "src/werkzeug/datastructures/cache_control.py"
+    ],
+    [
+      "src/werkzeug/sansio/response.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/sansio/response.py",
+      "src/werkzeug/utils.py"
+    ],
+    [
+      "src/werkzeug/sansio/utils.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/sansio/utils.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/sansio/utils.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/sansio/utils.py",
+      "src/werkzeug/urls.py"
+    ],
+    [
+      "src/werkzeug/serving.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/serving.py",
+      "src/werkzeug/_reloader.py"
+    ],
+    [
+      "src/werkzeug/serving.py",
+      "src/werkzeug/debug/__init__.py"
+    ],
+    [
+      "src/werkzeug/serving.py",
+      "src/werkzeug/debug/tbtools.py"
+    ],
+    [
+      "src/werkzeug/serving.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/serving.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/serving.py",
+      "src/werkzeug/middleware/shared_data.py"
+    ],
+    [
+      "src/werkzeug/serving.py",
+      "src/werkzeug/urls.py"
+    ],
+    [
+      "src/werkzeug/test.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/test.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/test.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/test.py",
+      "src/werkzeug/sansio/multipart.py"
+    ],
+    [
+      "src/werkzeug/test.py",
+      "src/werkzeug/urls.py"
+    ],
+    [
+      "src/werkzeug/test.py",
+      "src/werkzeug/utils.py"
+    ],
+    [
+      "src/werkzeug/test.py",
+      "src/werkzeug/wrappers/request.py"
+    ],
+    [
+      "src/werkzeug/test.py",
+      "src/werkzeug/wrappers/response.py"
+    ],
+    [
+      "src/werkzeug/test.py",
+      "src/werkzeug/wsgi.py"
+    ],
+    [
+      "src/werkzeug/testapp.py",
+      "src/werkzeug/serving.py"
+    ],
+    [
+      "src/werkzeug/testapp.py",
+      "src/werkzeug/wrappers/request.py"
+    ],
+    [
+      "src/werkzeug/testapp.py",
+      "src/werkzeug/wrappers/response.py"
+    ],
+    [
+      "src/werkzeug/urls.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/utils.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/utils.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/utils.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/utils.py",
+      "src/werkzeug/security.py"
+    ],
+    [
+      "src/werkzeug/utils.py",
+      "src/werkzeug/wrappers/__init__.py"
+    ],
+    [
+      "src/werkzeug/utils.py",
+      "src/werkzeug/wrappers/request.py"
+    ],
+    [
+      "src/werkzeug/utils.py",
+      "src/werkzeug/wrappers/response.py"
+    ],
+    [
+      "src/werkzeug/utils.py",
+      "src/werkzeug/wsgi.py"
+    ],
+    [
+      "src/werkzeug/wrappers/__init__.py",
+      "src/werkzeug/wrappers/request.py"
+    ],
+    [
+      "src/werkzeug/wrappers/__init__.py",
+      "src/werkzeug/wrappers/response.py"
+    ],
+    [
+      "src/werkzeug/wrappers/request.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/wrappers/request.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/wrappers/request.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/wrappers/request.py",
+      "src/werkzeug/formparser.py"
+    ],
+    [
+      "src/werkzeug/wrappers/request.py",
+      "src/werkzeug/sansio/request.py"
+    ],
+    [
+      "src/werkzeug/wrappers/request.py",
+      "src/werkzeug/test.py"
+    ],
+    [
+      "src/werkzeug/wrappers/request.py",
+      "src/werkzeug/utils.py"
+    ],
+    [
+      "src/werkzeug/wrappers/request.py",
+      "src/werkzeug/wsgi.py"
+    ],
+    [
+      "src/werkzeug/wrappers/response.py",
+      "src/werkzeug/_internal.py"
+    ],
+    [
+      "src/werkzeug/wrappers/response.py",
+      "src/werkzeug/datastructures/__init__.py"
+    ],
+    [
+      "src/werkzeug/wrappers/response.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/wrappers/response.py",
+      "src/werkzeug/http.py"
+    ],
+    [
+      "src/werkzeug/wrappers/response.py",
+      "src/werkzeug/sansio/response.py"
+    ],
+    [
+      "src/werkzeug/wrappers/response.py",
+      "src/werkzeug/test.py"
+    ],
+    [
+      "src/werkzeug/wrappers/response.py",
+      "src/werkzeug/urls.py"
+    ],
+    [
+      "src/werkzeug/wrappers/response.py",
+      "src/werkzeug/utils.py"
+    ],
+    [
+      "src/werkzeug/wrappers/response.py",
+      "src/werkzeug/wrappers/request.py"
+    ],
+    [
+      "src/werkzeug/wrappers/response.py",
+      "src/werkzeug/wsgi.py"
+    ],
+    [
+      "src/werkzeug/wsgi.py",
+      "src/werkzeug/exceptions.py"
+    ],
+    [
+      "src/werkzeug/wsgi.py",
+      "src/werkzeug/sansio/__init__.py"
+    ],
+    [
+      "src/werkzeug/wsgi.py",
+      "src/werkzeug/sansio/utils.py"
+    ]
+  ],
+  "positions": {
+    "src/werkzeug/__init__.py": {
+      "x": 75.0,
+      "y": 75.0
+    },
+    "src/werkzeug/_internal.py": {
+      "x": 225.0,
+      "y": 75.0
+    },
+    "src/werkzeug/_reloader.py": {
+      "x": 375.0,
+      "y": 75.0
+    },
+    "src/werkzeug/exceptions.py": {
+      "x": 525.0,
+      "y": 75.0
+    },
+    "src/werkzeug/formparser.py": {
+      "x": 75.0,
+      "y": 225.0
+    },
+    "src/werkzeug/http.py": {
+      "x": 225.0,
+      "y": 225.0
+    },
+    "src/werkzeug/local.py": {
+      "x": 375.0,
+      "y": 225.0
+    },
+    "src/werkzeug/security.py": {
+      "x": 525.0,
+      "y": 225.0
+    },
+    "src/werkzeug/serving.py": {
+      "x": 75.0,
+      "y": 375.0
+    },
+    "src/werkzeug/test.py": {
+      "x": 225.0,
+      "y": 375.0
+    },
+    "src/werkzeug/testapp.py": {
+      "x": 375.0,
+      "y": 375.0
+    },
+    "src/werkzeug/urls.py": {
+      "x": 525.0,
+      "y": 375.0
+    },
+    "src/werkzeug/user_agent.py": {
+      "x": 75.0,
+      "y": 525.0
+    },
+    "src/werkzeug/utils.py": {
+      "x": 225.0,
+      "y": 525.0
+    },
+    "src/werkzeug/wsgi.py": {
+      "x": 375.0,
+      "y": 525.0
+    },
+    "src/werkzeug/datastructures/__init__.py": {
+      "x": 75.0,
+      "y": 765.0
+    },
+    "src/werkzeug/datastructures/accept.py": {
+      "x": 225.0,
+      "y": 765.0
+    },
+    "src/werkzeug/datastructures/auth.py": {
+      "x": 375.0,
+      "y": 765.0
+    },
+    "src/werkzeug/datastructures/cache_control.py": {
+      "x": 525.0,
+      "y": 765.0
+    },
+    "src/werkzeug/datastructures/csp.py": {
+      "x": 75.0,
+      "y": 915.0
+    },
+    "src/werkzeug/datastructures/etag.py": {
+      "x": 225.0,
+      "y": 915.0
+    },
+    "src/werkzeug/datastructures/file_storage.py": {
+      "x": 375.0,
+      "y": 915.0
+    },
+    "src/werkzeug/datastructures/headers.py": {
+      "x": 525.0,
+      "y": 915.0
+    },
+    "src/werkzeug/datastructures/mixins.py": {
+      "x": 75.0,
+      "y": 1065.0
+    },
+    "src/werkzeug/datastructures/range.py": {
+      "x": 225.0,
+      "y": 1065.0
+    },
+    "src/werkzeug/datastructures/structures.py": {
+      "x": 375.0,
+      "y": 1065.0
+    },
+    "src/werkzeug/debug/__init__.py": {
+      "x": 765.0,
+      "y": 765.0
+    },
+    "src/werkzeug/debug/console.py": {
+      "x": 915.0,
+      "y": 765.0
+    },
+    "src/werkzeug/debug/repr.py": {
+      "x": 765.0,
+      "y": 915.0
+    },
+    "src/werkzeug/debug/tbtools.py": {
+      "x": 915.0,
+      "y": 915.0
+    },
+    "src/werkzeug/middleware/__init__.py": {
+      "x": 75.0,
+      "y": 1305.0
+    },
+    "src/werkzeug/middleware/dispatcher.py": {
+      "x": 225.0,
+      "y": 1305.0
+    },
+    "src/werkzeug/middleware/http_proxy.py": {
+      "x": 375.0,
+      "y": 1305.0
+    },
+    "src/werkzeug/middleware/lint.py": {
+      "x": 75.0,
+      "y": 1455.0
+    },
+    "src/werkzeug/middleware/profiler.py": {
+      "x": 225.0,
+      "y": 1455.0
+    },
+    "src/werkzeug/middleware/proxy_fix.py": {
+      "x": 375.0,
+      "y": 1455.0
+    },
+    "src/werkzeug/middleware/shared_data.py": {
+      "x": 75.0,
+      "y": 1605.0
+    },
+    "src/werkzeug/routing/__init__.py": {
+      "x": 615.0,
+      "y": 1305.0
+    },
+    "src/werkzeug/routing/converters.py": {
+      "x": 765.0,
+      "y": 1305.0
+    },
+    "src/werkzeug/routing/exceptions.py": {
+      "x": 915.0,
+      "y": 1305.0
+    },
+    "src/werkzeug/routing/map.py": {
+      "x": 615.0,
+      "y": 1455.0
+    },
+    "src/werkzeug/routing/matcher.py": {
+      "x": 765.0,
+      "y": 1455.0
+    },
+    "src/werkzeug/routing/rules.py": {
+      "x": 915.0,
+      "y": 1455.0
+    },
+    "src/werkzeug/sansio/__init__.py": {
+      "x": 75.0,
+      "y": 1845.0
+    },
+    "src/werkzeug/sansio/http.py": {
+      "x": 225.0,
+      "y": 1845.0
+    },
+    "src/werkzeug/sansio/multipart.py": {
+      "x": 375.0,
+      "y": 1845.0
+    },
+    "src/werkzeug/sansio/request.py": {
+      "x": 75.0,
+      "y": 1995.0
+    },
+    "src/werkzeug/sansio/response.py": {
+      "x": 225.0,
+      "y": 1995.0
+    },
+    "src/werkzeug/sansio/utils.py": {
+      "x": 375.0,
+      "y": 1995.0
+    },
+    "src/werkzeug/wrappers/__init__.py": {
+      "x": 615.0,
+      "y": 1845.0
+    },
+    "src/werkzeug/wrappers/request.py": {
+      "x": 765.0,
+      "y": 1845.0
+    },
+    "src/werkzeug/wrappers/response.py": {
+      "x": 615.0,
+      "y": 1995.0
+    }
+  }
+}
